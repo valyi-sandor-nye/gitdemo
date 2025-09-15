@@ -9,7 +9,7 @@ public class Main {
         return "hello, ";
     }
     private static String b() {
-        return "world ";
+        return "világ ";
     }
 
 }
